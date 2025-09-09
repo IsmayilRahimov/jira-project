@@ -1,0 +1,7 @@
+1.PasswordConfig(BCyrpt Password encoder)- sifreni hashlayir gizli qalmasini temin edir:
+2.JwtUtill - Biz burada token yaradiriq ve tokenin icerisinden username parse edib cixaririq:
+3.JwtFilter -gelen requestde filter edib tokeni yoxlayiriq
+4.SecurityConfig - burada qaydalari tenzimleyirik
+5.UserDetailsServiceCon -Spring securitye DB-daki useri uygunlasdirir
+6.AuthService - AuthController
+7.AuthSerive - burada mentiq yazilir
