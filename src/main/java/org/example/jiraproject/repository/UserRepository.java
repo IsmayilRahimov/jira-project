@@ -1,6 +1,6 @@
 package org.example.jiraproject.repository;
 
-import org.example.jiraproject.model.UsersOr;
+import org.example.jiraproject.jpa.UsersOr;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

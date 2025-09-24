@@ -1,4 +1,4 @@
-package org.example.jiraproject.model;
+package org.example.jiraproject.model.mongo;
 
 
 import lombok.AllArgsConstructor;
@@ -10,7 +10,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
 import java.time.LocalDate;
 
 @Data // lombokun anotasiyasi
-@Document("/task-jira") // taskjira adinda collection yaradiriq
+@Document("task-jira") // taskjira adinda collection yaradiriq
 @NoArgsConstructor //  bos constructor yaradiriq
 @AllArgsConstructor  // butun fildsleri istifade etmek ucun yaraditdigimiz constructor
 public class Task { // bu task entity ayrica tasklari idare etmek  ucun yaradilir

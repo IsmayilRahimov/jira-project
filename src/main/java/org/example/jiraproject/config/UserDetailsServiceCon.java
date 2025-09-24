@@ -1,7 +1,7 @@
 package org.example.jiraproject.config;
 
 import lombok.RequiredArgsConstructor;
-import org.example.jiraproject.model.UsersOr;
+import org.example.jiraproject.jpa.UsersOr;
 import org.example.jiraproject.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

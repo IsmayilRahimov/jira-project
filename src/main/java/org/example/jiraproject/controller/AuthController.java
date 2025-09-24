@@ -2,7 +2,7 @@ package org.example.jiraproject.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.example.jiraproject.service.AuthService;
-import org.example.jiraproject.model.UsersOr;
+import org.example.jiraproject.jpa.UsersOr;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;

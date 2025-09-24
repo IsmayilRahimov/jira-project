@@ -1,4 +1,4 @@
-package org.example.jiraproject.model;
+package org.example.jiraproject.jpa;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

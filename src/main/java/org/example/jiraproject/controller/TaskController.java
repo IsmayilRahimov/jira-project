@@ -1,7 +1,7 @@
 package org.example.jiraproject.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.example.jiraproject.model.Task;
+import org.example.jiraproject.model.mongo.Task;
 import org.example.jiraproject.service.TaskService;
 import org.springframework.web.bind.annotation.*;
 
