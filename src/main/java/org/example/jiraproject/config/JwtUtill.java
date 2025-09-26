@@ -10,8 +10,8 @@ import java.sql.Date;
 
 public class JwtUtill {
 
-    private final String SECRET = "Secret";   // tokeni imzalamaq ucun gizli acardir (256) bit olmalidir
-    private final long EXPIRATIOn = 860000;  // tokenin omrunu gosterir 14 deqiqe 20 saniye
+    private final String SECRET = "mySecretKeyThatIsAtLeast256BitsLongAndSecure123";   // tokeni imzalamaq ucun gizli acardir (256) bit olmalidir
+    private final long EXPIRATIOn = 3600000;  // 1 saat
 
 
     public String generateToken(String username) {
